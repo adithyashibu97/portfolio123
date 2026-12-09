@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ADITHYA. — Student &amp; Aspiring Frontend Developer</title>
+  <meta name="description" content="Personal developer portfolio of Adithya, a student and aspiring frontend developer from Kerala, India, building creative and modern digital experiences." />
+  <meta name="theme-color" content="#050505" />
+
+  <!-- Open Graph / SEO -->
+  <meta property="og:title" content="ADITHYA. — Aspiring Frontend Developer" />
+  <meta property="og:description" content="Exploring the intersection of creativity, technology, and meaningful digital experiences." />
+  <meta property="og:type" content="website" />
+
+  <!-- Inline SVG Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23050505'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-weight='700' font-size='32' fill='%232997FF'%3EA.%3C/text%3E%3C/svg%3E" />
+
+  <!-- Premium Typography: Inter & Space Grotesk -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Custom Loading Screen -->
+  <div id="loader" class="loader" aria-hidden="true">
+    <div class="loader-inner">
+      <span class="loader-logo">ADITHYA<span class="accent-dot">.</span></span>
+      <div class="loader-bar"><div class="loader-progress"></div></div>
+    </div>
+  </div>
+
+  <!-- Ambient Background Glows -->
+  <div class="ambient-glow ambient-glow--top" aria-hidden="true"></div>
+  <div class="ambient-glow ambient-glow--mid" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo" aria-label="Adithya Home">
+        ADITHYA<span class="accent-dot">.</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#journey" class="nav-link">Journey</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="theme-toggle" class="icon-btn" aria-label="Toggle light and dark mode" title="Toggle theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button id="mobile-menu-btn" class="icon-btn mobile-only" aria-label="Open navigation menu" aria-expanded="false">
+          <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div id="mobile-drawer" class="mobile-drawer" aria-hidden="true">
+      <a href="#home" class="mobile-link">Home</a>
+      <a href="#about" class="mobile-link">About</a>
+      <a href="#skills" class="mobile-link">Skills</a>
+      <a href="#projects" class="mobile-link">Projects</a>
+      <a href="#journey" class="mobile-link">Journey</a>
+      <a href="#contact" class="mobile-link">Contact</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- 3. HERO SECTION -->
+    <section id="home" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <p class="hero-eyebrow">
+            <span class="status-dot" aria-hidden="true"></span>
+            HELLO, WORLD. I'M ADITHYA.
+          </p>
+          <h1 class="hero-title">
+            Building Digital Experiences That <span class="gradient-text">Feel Different.</span>
+          </h1>
+          <p class="hero-subtitle">
+            An aspiring developer exploring the intersection of creativity, technology, and meaningful digital experiences.
+          </p>
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">
+              <span>Explore My Work</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-glass">Let's Connect</a>
+          </div>
+          <div class="hero-meta">
+            <span>Student &bull; Aspiring Frontend Developer</span>
+            <span>Kerala, India</span>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div id="hero-3d-container" class="canvas-wrap"></div>
+          <div class="hero-visual-fallback">
+            <div class="orb-ring orb-ring--1"></div>
+            <div class="orb-ring orb-ring--2"></div>
+            <div class="orb-core"></div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-indicator" aria-label="Scroll to About section">
+        <span class="scroll-mouse"><span class="scroll-wheel"></span></span>
+        <span class="scroll-text">Scroll</span>
+      </a>
+    </section>
+
+    <!-- 4. ABOUT ME SECTION -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">ABOUT ME</span>
+          <h2 class="section-title">More Than Just Code.</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-card glass-card reveal">
+            <div class="profile-avatar" aria-hidden="true">
+              <div class="avatar-ring"></div>
+              <span class="avatar-initials">A.</span>
+            </div>
+            <div class="profile-info">
+              <h3>Adithya</h3>
+              <p class="profile-role">Student &bull; Aspiring Frontend Developer</p>
+              <div class="profile-badges">
+                <span class="badge">Fresher</span>
+                <span class="badge">Kerala, India</span>
+              </div>
+            </div>
+            <div class="info-cards-grid">
+              <div class="mini-info-card">
+                <span class="mini-label">Location</span>
+                <span class="mini-value">Based in Kerala, India</span>
+              </div>
+              <div class="mini-info-card">
+                <span class="mini-label">Current Focus</span>
+                <span class="mini-value">Currently learning React</span>
+              </div>
+              <div class="mini-info-card">
+                <span class="mini-label">Discipline</span>
+                <span class="mini-value">Focused on frontend development</span>
+              </div>
+              <div class="mini-info-card">
+                <span class="mini-label">Mindset</span>
+                <span class="mini-value">Always exploring new technologies</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-editorial reveal">
+            <p class="lead-text">
+              Hey, I'm Adithya — a curious developer and technology enthusiast passionate about transforming creative ideas into beautiful digital experiences.
+            </p>
+            <p class="body-text">
+              I enjoy exploring modern web technologies, experimenting with interactive interfaces, and building websites that combine aesthetics with functionality. My interest in frontend development stems from a love for clean visual storytelling and the craft of turning static concepts into responsive, living interfaces.
+            </p>
+            <p class="body-text">
+              Currently learning, building, experimenting, and constantly pushing my creative boundaries. I approach problem-solving by breaking complex challenges into small, thoughtful steps and iterating until every detail feels right.
+            </p>
+            <div class="about-traits">
+              <span>Creative</span>
+              <span>Curious</span>
+              <span>Modern</span>
+              <span>Minimalist</span>
+              <span>Innovative</span>
+              <span>Detail-oriented</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. TECH STACK SECTION -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">TECH STACK</span>
+          <h2 class="section-title">My Creative Toolkit.</h2>
+          <p class="section-subtitle">Technologies and tools I use to design, build, and ship modern web interfaces.</p>
+        </div>
+
+        <div id="skills-grid" class="skills-grid">
+          <!-- Populated dynamically from app.js for easy extensibility -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. PROJECT SHOWCASE -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">PORTFOLIO</span>
+          <h2 class="section-title">Selected Works.</h2>
+          <p class="section-subtitle">Experiments, ideas, and projects brought to life.</p>
+          <p class="sample-notice">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"></circle>
+              <line x1="12" y1="16" x2="12" y2="12"></line>
+              <line x1="12" y1="8" x2="12.01" y2="8"></line>
+            </svg>
+            Note: These are editable sample project concepts for demonstration until replaced with live deployments.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Project categories">
+          <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
+          <button class="filter-btn" data-filter="web" role="tab" aria-selected="false">Web Development</button>
+          <button class="filter-btn" data-filter="react" role="tab" aria-selected="false">React</button>
+          <button class="filter-btn" data-filter="ui" role="tab" aria-selected="false">UI Experiments</button>
+        </div>
+
+        <div id="projects-grid" class="projects-grid">
+          <!-- Populated dynamically from app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. MY JOURNEY SECTION -->
+    <section id="journey" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">MY JOURNEY</span>
+          <h2 class="section-title">Every Expert Was Once a Beginner.</h2>
+          <p class="section-subtitle">Editable sample milestones capturing my continuous learning path.</p>
+        </div>
+
+        <div class="timeline" id="timeline">
+          <!-- Populated dynamically from app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. CREATIVE LAB SECTION -->
+    <section id="lab" class="section lab-section">
+      <div class="container">
+        <div class="lab-card glass-card reveal">
+          <div class="lab-content">
+            <span class="section-tag">CREATIVE LAB</span>
+            <h2 class="section-title">Beyond The Browser.</h2>
+            <p class="body-text">
+              An interactive 3D playground exploring real-time geometry, shader-inspired lighting, and mouse-reactive motion. Move your cursor across the canvas or click to shift the energy state.
+            </p>
+            <div class="lab-controls">
+              <button id="lab-mode-btn" class="btn btn-primary">Morph Geometry</button>
+              <button id="lab-pulse-btn" class="btn btn-glass">Pulse Energy</button>
+            </div>
+          </div>
+          <div class="lab-canvas-wrap" id="lab-3d-container" aria-label="Interactive 3D Creative Lab"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. CONTACT SECTION -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">CONTACT</span>
+          <h2 class="section-title">Have an Idea? Let's Build It.</h2>
+          <p class="section-subtitle">I'm always interested in learning, collaborating, and exploring new opportunities.</p>
+        </div>
+
+        <div class="contact-grid">
+          <form id="contact-form" class="contact-form glass-card reveal" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" placeholder="Your name" required />
+                <span class="field-error" id="error-name"></span>
+              </div>
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" required />
+                <span class="field-error" id="error-email"></span>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="Project inquiry or collaboration" required />
+              <span class="field-error" id="error-subject"></span>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell me about your idea..." required></textarea>
+              <span class="field-error" id="error-message"></span>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+            <div id="form-feedback" class="form-feedback" role="status" aria-live="polite"></div>
+          </form>
+
+          <div class="contact-sidebar reveal">
+            <div class="glass-card contact-info-card">
+              <h3>Connect</h3>
+              <p class="body-text">Replace these placeholder links with your actual profiles when ready.</p>
+              <div class="social-links-list">
+                <a href="#contact" data-placeholder="true" class="social-item">
+                  <span>GitHub</span>
+                  <span class="social-handle">github.com/your-username (placeholder)</span>
+                </a>
+                <a href="#contact" data-placeholder="true" class="social-item">
+                  <span>LinkedIn</span>
+                  <span class="social-handle">linkedin.com/in/your-profile (placeholder)</span>
+                </a>
+                <a href="#contact" data-placeholder="true" class="social-item">
+                  <span>Instagram</span>
+                  <span class="social-handle">@your.handle (placeholder)</span>
+                </a>
+                <a href="#contact" data-placeholder="true" class="social-item">
+                  <span>Email</span>
+                  <span class="social-handle">hello@yourdomain.com (placeholder)</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 10. FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#home" class="nav-logo">ADITHYA<span class="accent-dot">.</span></a>
+        <p class="footer-location">Kerala, India</p>
+        <p class="footer-tagline">Designed with curiosity. Built with passion.</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#journey">Journey</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div class="footer-actions">
+        <button id="back-to-top" class="btn btn-glass" aria-label="Back to top">
+          <span>Back to Top</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="12" y1="19" x2="12" y2="5"></line>
+            <polyline points="5 12 12 5 19 12"></polyline>
+          </svg>
+        </button>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; <span id="copyright-year"></span> Adithya. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Three.js (lazy-used for 3D Hero & Creative Lab, with graceful CSS fallback) -->
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script defer src="app.js"></script>
+</body>
+</html>
